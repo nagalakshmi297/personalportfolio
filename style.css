@@ -1,0 +1,188 @@
+/* ===== Global ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ===== Theme Colors ===== */
+:root {
+  --bg: #0d1117;
+  --text: #e6edf3;
+  --card: rgba(255, 255, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.15);
+  --primary: #00d4ff;
+}
+
+.light-mode {
+  --bg: #f2f2f2;
+  --text: #111;
+  --card: #ffffffb0;
+  --border: #ccc;
+  --primary: #0099cc;
+}
+
+/* ===== Theme Toggle ===== */
+.theme-toggle {
+  position: fixed;
+  right: 25px;
+  top: 25px;
+  background: var(--card);
+  padding: 12px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  z-index: 1000;
+}
+
+/* ===== Header ===== */
+header {
+  background: linear-gradient(135deg, var(--bg), #141b2b);
+}
+
+/* ===== Navigation (TOP BAR) ===== */
+nav {
+  height: 80px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li {
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+/* ===== HERO (FIRST PAGE) ===== */
+.hero {
+  min-height: calc(100vh - 80px); /* full screen below nav */
+  padding: 0 7%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 6vw, 60px);
+  line-height: 1.25;
+  max-width: 800px;
+}
+
+.hero span {
+  color: var(--primary);
+}
+
+.btn {
+  margin-top: 25px;
+  display: inline-block;
+  padding: 12px 25px;
+  background: var(--primary);
+  color: #111;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  background: #00a3cc;
+}
+
+/* ===== Sections ===== */
+.section {
+  padding: 90px 7%;
+}
+
+/* ===== Skills ===== */
+.skills-grid {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+}
+
+.skill-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 25px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+/* ===== Projects ===== */
+.projects-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 30px;
+}
+
+.project-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* ===== Contact ===== */
+form input,
+form textarea {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #0f172a;
+  color: #8da0b5;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 850px) {
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+}
