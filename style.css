@@ -108,6 +108,7 @@ nav {
   font-weight: 600;
   text-decoration: none;
   transition: 0.3s;
+  width: 180px;
 }
 
 .btn:hover {
